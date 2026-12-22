@@ -63,12 +63,16 @@ header .btn{min-height:42px;padding:0 16px;font-size:15px}
 .chip b{color:var(--g)}
 .points{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:30px;color:#d8efe7}
 .points span::before{content:"✓ ";color:var(--gold2);font-weight:800}
+.offer{display:inline-flex;align-items:center;gap:10px;margin:0 0 18px;padding:9px 18px;border-radius:14px;background:linear-gradient(160deg,var(--gold2),var(--gold));color:var(--navy);font:800 18px Cairo,sans-serif;text-decoration:none;box-shadow:0 10px 26px rgba(0,0,0,.25)}
+.offer small{font:600 14px 'IBM Plex Sans Arabic',sans-serif;opacity:.85}
+.offer-p{display:block;margin:6px 0 14px;padding:10px 14px;border-radius:12px;background:linear-gradient(160deg,var(--gold2),var(--gold));color:var(--navy);font:800 18px Cairo,sans-serif;text-align:center}
 @media(max-width:820px){.hero .in{grid-template-columns:1fr}.stage{height:520px}.stage .box{inset:0}}
 </style>
 <section class="hero band" id="top"><div class="in">
  <div>
   <span class="tag">من تطبيقاتي برو · تطبيق أندرويد</span>
   <h1>جرد الصيدلية<span>امسح الباركود… وبيانات الدواء جاهزة</span></h1>
+  <a class="offer" href="https://wa.me/963988762994?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B9%D8%B1%D8%B6%20%D8%AC%D8%B1%D8%AF%20%D8%A7%D9%84%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9%20%D8%A8%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%20%D8%A7%D9%84%D8%AE%D8%A7%D8%B5">عرض بسعر خاص حتى نهاية السنة <small>حتى 31 كانون الأول · اسألنا على واتساب</small></a>
   <p class="lead">جرد وصلاحيات وأسعار ومبيعات صيدليتك على جوالك. امسح العلبة فيظهر اسم الدواء وتركيبه وشركته وسعره، وأكمل أنت الكمية والتاريخ فقط.</p>
   <div class="acts"><a class="btn wa" href="https://wa.me/963988762994?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AA%D8%AC%D8%B1%D8%A8%D8%A9%20%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%20%D8%AC%D8%B1%D8%AF%20%D8%A7%D9%84%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9">جرّبه مجاناً 7 أيام</a><a class="btn ghost" href="#how">شاهد الفيديو</a></div>
   <div class="points"><span>أكثر من 22 ألف دواء سوري بأسعارها</span><span>يعمل دون إنترنت</span><span>بياناتك على جوالك فقط</span></div>
@@ -139,7 +143,17 @@ header .btn{min-height:42px;padding:0 16px;font-size:15px}
 @media(max-width:860px){#new .in{grid-template-columns:1fr}}
 </style>
 <section class="band" id="new"><div class="in">
- <div class="hd"><h2>الجديد في جرد الصيدلية (النسخة 3.0)</h2><p>نسخ احتياطي تلقائي على Google Drive، ودليل الأدوية كله في جيبك، وتحديث الأسعار بضغطة.</p></div>
+ <div class="hd"><h2>الجديد في جرد الصيدلية (النسخة 3.2)</h2><p>نشرات أسعار الشركات تدخل التطبيق مباشرة، وتصحيح المبيعات بعد حفظها، ومزامنة أقوى بين الجوالين.</p></div>
+ <div class="nw"><span class="tg">جديد 3.2</span><h3>تحديث الأسعار من نشرة الشركة</h3>
+  <p>وصلتك نشرة أسعار جديدة؟ زر «تحديث الأسعار من نشرة شركة» يقرأها <b>دون إنترنت</b>: صورة من تطبيق الموزّع أو من واتساب، أو جدول ممسوح، أو نص رسالة واتساب تنسخه وتلصقه، أو ملف إكسل. بالعربي أو بالإنجليزي.</p>
+  <p>يعرض كل مادة بسعر الشراء وسعر البيع لتراجعها قبل التطبيق، ثم يحدّث أسعار أدويتك، ويحدّث دليل الأدوية ويضيف إليه المواد الجديدة، فتجد سعرها جاهزاً إذا اشتريتها لاحقاً. ويعرف الشركة صاحبة النشرة فلا يغيّر سعر دواء بنفس الاسم من شركة أخرى. وفيه زر تراجع.</p></div>
+ <div class="nw"><span class="tg">جديد 3.2</span><h3>تصحيح المبيعات بعد حفظها</h3>
+  <p>أدخلت بيعاً بالخطأ؟ اضغط على العملية في «المبيعات» وعدّل العدد أو السعر أو الدواء، أو احذفها. المخزون يرجع إلى نفس الدفعات تلقائياً، والتعديل يصل إلى الجوال الثاني.</p></div>
+ <div class="nw"><span class="tg">جديد 3.2</span><h3>مزامنة أقوى بين جوالين</h3>
+  <p>أصلحنا حالة كانت تُضيع بعض التعديلات بين الجوالين، وأضفنا تنبيهاً يظهر إذا اختلفت البيانات بينهما، فتعرف فوراً وتعالج الأمر.</p></div>
+ <div class="nw"><span class="tg">أسعار محدّثة</span><h3>دليل الأدوية بأسعار كانون الأول</h3>
+  <p>أسعار شركات فام فارما وسينالاين وميديكو وبيوميد محدّثة في الدليل المدمج بالليرة الجديدة.</p></div>
+ <h3 style="margin:26px 0 8px">من النسخة 3.0</h3>
  <div class="nw"><span class="tg">جديد 3.0</span><h3>نسخة احتياطية تلقائية على Google Drive</h3>
   <p>إذا سُرق الجوال أو تعطّل فجأة، تبقى بياناتك محفوظة في حسابك على Google. تختار المكان <b>مرة واحدة</b> من «المزيد» ← «النسخ الاحتياطي على Google Drive»، ثم يحدّث التطبيق النسخة بنفسه بعد كل تغيير، ويرفعها Google Drive متى توفّر الإنترنت.</p>
   <p>على جوال جديد: ثبّت التطبيق، وسجّل في Google Drive بالحساب نفسه، ثم «استعادة نسخة احتياطية» واختر الملف من Drive. (يحتاج الجوال الجديد كود تفعيل خاصاً به.) والميزة نفسها موجودة في <b>دفتر الديون 1.1</b>.</p></div>
@@ -182,6 +196,7 @@ header .btn{min-height:42px;padding:0 16px;font-size:15px}
   <div class="plan">
    <h3>جرد الصيدلية · النسخة الكاملة</h3>
    <div class="price">تواصل معنا لمعرفة السعر</div>
+   <span class="offer-p">عرض بسعر خاص حتى نهاية السنة</span>
    <ul><li>عدد غير محدود من الأدوية</li><li>ملفات إكسل منسقة للجرد والمبيعات</li><li>تحديث دليل الأدوية والأسعار</li><li>دعم وتحديثات عبر واتساب</li></ul>
    <a class="btn wa" href="https://wa.me/963988762994">اطلب التطبيق على واتساب</a>
   </div>
@@ -204,7 +219,7 @@ header .btn{min-height:42px;padding:0 16px;font-size:15px}
  <h2>تطبيقاتي برو</h2>
  <p class="lead">نصنع تطبيقات بسيطة وعملية للجوال والكمبيوتر، للأعمال الصغيرة في سوريا: تعمل دون إنترنت، بالعربية، وتوفّر ساعات من العمل اليدوي.</p>
  <div class="grid">
-  <div class="app"><div class="ic"><svg width="34" height="34" viewBox="0 0 34 34"><rect x="12" y="3" width="10" height="28" rx="3" fill="#0b6b57"/><rect x="3" y="12" width="28" height="10" rx="3" fill="#0b6b57"/></svg></div><span class="st on">أندرويد · متاح الآن</span><h3>جرد الصيدلية</h3><p>الجرد والصلاحيات والأسعار والمبيعات بمسح الباركود.</p><a class="btn ghost" href="#top" style="color:#fff;min-height:44px;font-size:16px;align-self:flex-start">التفاصيل</a></div>
+  <div class="app"><div class="ic"><svg width="34" height="34" viewBox="0 0 34 34"><rect x="12" y="3" width="10" height="28" rx="3" fill="#0b6b57"/><rect x="3" y="12" width="28" height="10" rx="3" fill="#0b6b57"/></svg></div><span class="st on">أندرويد · متاح الآن</span><h3>جرد الصيدلية</h3><p>الجرد والصلاحيات والأسعار والمبيعات بمسح الباركود.</p><p style="color:var(--gold2);font-weight:700">عرض بسعر خاص حتى نهاية السنة</p><a class="btn ghost" href="#top" style="color:#fff;min-height:44px;font-size:16px;align-self:flex-start">التفاصيل</a></div>
   <div class="app"><div class="ic"><svg width="38" height="38" viewBox="0 0 38 38"><rect x="7" y="3" width="24" height="32" rx="3" fill="none" stroke="#0b6b57" stroke-width="3"/><path d="M7 9h-3M7 16h-3M7 23h-3M7 30h-3" stroke="#0b6b57" stroke-width="2.6"/><path d="M13 12h12M13 18h12M13 24h7" stroke="#d4af5a" stroke-width="2.6" stroke-linecap="round"/></svg></div><span class="st on">أندرويد · متاح الآن</span><h3>دفتر الديون</h3><p>دفتر ديون للمحلات والبقاليات: لكل زبون حسابه ودفعاته ورصيده، والمتأخرون عن الدفع، وكشف حساب وتذكير مهذّب يُرسل على واتساب، وملف إكسل. <b>جديد:</b> المزامنة بين أكثر من جوال على نفس الواي فاي، ونسخ تلقائي على Google Drive. يعمل دون إنترنت، وتجربة مجانية 7 أيام.</p><a class="btn ghost" href="https://wa.me/963988762994?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%20%D8%AF%D9%81%D8%AA%D8%B1%20%D8%A7%D9%84%D8%AF%D9%8A%D9%88%D9%86" style="color:#fff;min-height:44px;font-size:16px;align-self:flex-start">اطلبه</a></div>
   <div class="app"><div class="ic"><svg width="38" height="38" viewBox="0 0 38 38"><rect x="10" y="3" width="18" height="10" rx="1.5" fill="none" stroke="#0b6b57" stroke-width="3"/><rect x="3" y="13" width="32" height="14" rx="3" fill="none" stroke="#0b6b57" stroke-width="3"/><rect x="10" y="23" width="18" height="12" rx="1.5" fill="#fff" stroke="#0b6b57" stroke-width="3"/><path d="M14 29l3 3 6-6" fill="none" stroke="#d4af5a" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div><span class="st on">كمبيوتر وأندرويد · متاح الآن</span><h3>جاهز للطباعة</h3><p>لمكتبات الطباعة والتصوير: صوّر الورقة بالجوال، فيقصّها ويسوّي ميلانها ويبيّض الورق ويزيل السواد، ويضعها على صفحة A4 كأنها مطبوعة من أصلها. ويصلح ملفات PDF وWord والصور التالفة، ويدمج ويفصل ويرتب الصفحات. <b>جديد:</b> «تبييض كامل» يزيل البقع والظلال وآثار السكانر وسطور الدفتر، وكتابة الأوراق المكتوبة بخط اليد على الكمبيوتر بمساعدة Google Lens وحفظها Word أو PDF.</p><a class="btn ghost" href="https://wa.me/963988762994?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%20%D8%AC%D8%A7%D9%87%D8%B2%20%D9%84%D9%84%D8%B7%D8%A8%D8%A7%D8%B9%D8%A9" style="color:#fff;min-height:44px;font-size:16px;align-self:flex-start">اطلبه</a></div>
   <div class="app"><div class="ic"><svg width="38" height="38" viewBox="0 0 38 38"><path d="M3 9a3 3 0 0 1 3-3h8l4 4h14a3 3 0 0 1 3 3v17a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3z" fill="none" stroke="#0b6b57" stroke-width="3"/><path d="M11 19h16M11 25h10" stroke="#d4af5a" stroke-width="3" stroke-linecap="round"/></svg></div><span class="st on">ويندوز وأندرويد · متاح الآن</span><h3>منظّم الملفات</h3><p>يجد الملفات المكررة بمقارنة محتواها لا أسمائها، ويرتب الصور والفيديو والمستندات في مجلدات حسب النوع والتاريخ، مع إمكانية التراجع. <b>جديد على الجوال:</b> ينظّف صور واتساب وتيليغرام والتنزيلات المكررة ويوفّر المساحة، ويُبقي النسخة الأصلية من الكاميرا.</p><a class="btn ghost" href="https://wa.me/963988762994?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%20%D9%85%D9%86%D8%B8%D9%85%20%D8%A7%D9%84%D9%85%D9%84%D9%81%D8%A7%D8%AA" style="color:#fff;min-height:44px;font-size:16px;align-self:flex-start">اطلبه</a></div>
@@ -225,7 +240,7 @@ header .btn{min-height:42px;padding:0 16px;font-size:15px}
 <section class="band" id="dl"><div class="in">
  <h2>تحميل التطبيقات</h2><p class="note" style="margin-top:8px">أحدث النسخ. كل تطبيق فيه تجربة مجانية، وبعدها يحتاج كود تفعيل لجهازك: أرسل لنا «رقم الجهاز» من داخل التطبيق على واتساب.</p>
  <div class="grid">
-  <div class="dlc"><h3>جرد الصيدلية</h3><div class="v">أندرويد · النسخة 3.0.1 · 8.8 ميغا</div><p class="v">نسخ تلقائي على Google Drive، ودليل الأدوية، وتحديث الأسعار.</p><a class="btn wa" href="dl/jard-pharmacy.apk" download="جرد الصيدلية.apk">تحميل التطبيق</a></div>
+  <div class="dlc"><h3>جرد الصيدلية</h3><div class="v">أندرويد · النسخة 3.2 · 8.8 ميغا</div><p class="v">تحديث الأسعار من نشرات الشركات (صورة أو نص واتساب)، وتصحيح المبيعات، ومزامنة أقوى بين جوالين.</p><p class="v" style="font-weight:700">عرض بسعر خاص حتى نهاية السنة</p><a class="btn wa" href="dl/jard-pharmacy.apk" download="جرد الصيدلية.apk">تحميل التطبيق</a></div>
   <div class="dlc"><h3>دفتر الديون</h3><div class="v">أندرويد · النسخة 1.2 · 0.3 ميغا</div><p class="v">ديون الزبائن وتذكيرهم على واتساب، والمزامنة بين الجوالات، ونسخ تلقائي على Google Drive.</p><a class="btn wa" href="dl/daftar-debts.apk" download="دفتر الديون.apk">تحميل التطبيق</a></div>
   <div class="dlc"><h3>جاهز للطباعة</h3><div class="v">كمبيوتر وأندرويد · النسخة 1.7 · 13.3 ميغا</div><p class="v">ملف مضغوط فيه نسخة الكمبيوتر ونسخة الأندرويد وطريقة الاستعمال.</p><a class="btn wa" href="dl/jahez-print.zip" download="جاهز للطباعة.zip">تحميل</a></div>
   <div class="dlc"><h3>منظّم الملفات</h3><div class="v">ويندوز · النسخة 2.0 · 18 كيلوبايت</div><p class="v">فكّ الضغط وشغّل «تشغيل منظّم الملفات».</p><a class="btn wa" href="dl/file-organizer.zip" download="منظّم الملفات.zip">تحميل</a></div>
